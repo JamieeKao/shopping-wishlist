@@ -1,0 +1,16 @@
+# 資料庫設計
+
+程式依標題名稱找欄位，請不要更改工作表或欄位名稱。
+
+| 工作表 | 欄位 |
+|---|---|
+| Lists | LIST_ID、LIST_NAME、DESCRIPTION、ICON、CREATED_BY、CREATED_AT、UPDATED_AT、STATUS、DUPLICATE_CHECK |
+| Wishlist | ITEM_ID、LIST_ID、ITEM_NAME、QUANTITY、NOTE、USER_ID、USER_NAME、CREATED_AT、UPDATED_AT、IS_DELETED |
+| Users | USER_ID、LINE_USER_ID、USER_NAME、PICTURE_URL、CREATED_AT、UPDATED_AT、STATUS |
+| Activity_Log | LOG_ID、USER_ID、LIST_ID、ITEM_ID、ACTION、DETAILS、CREATED_AT |
+
+- 刪除清單：`STATUS = DELETED`。刪除許願：`IS_DELETED = TRUE`。資料列都會保留。
+- 停用使用者：把 Users 的 `STATUS` 改成 `INACTIVE`。
+- 首頁的「最後更新時間」取清單與其許願中最晚的 `UPDATED_AT`。
+- 直接在試算表修改的內容，約 1 分鐘內會出現在開著的畫面。
+- `LINE_USER_ID` 只存在試算表，不會傳到前端。
