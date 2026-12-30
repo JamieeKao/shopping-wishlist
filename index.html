@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#111111">
+<title>採買清單</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+  <div class="login">
+    <div class="hero">
+      <img src="assets/hero.svg" alt="" width="800" height="460">
+      <div class="tag tag-dark"><b>鮮奶</b><span>2 瓶</span></div>
+      <div class="tag tag-light"><b>珍珠奶茶</b><span>半糖少冰</span></div>
+    </div>
+    <div class="login-text">
+      <h1>正在用 LINE 登入</h1>
+      <p>完成後會直接打開清單，不用輸入名字。</p>
+      <div class="progress" role="progressbar" aria-label="登入中"><span></span></div>
+      <p class="muted small">第一次使用時，LINE 會請你同意提供名稱和頭像。</p>
+    </div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>請開啟瀏覽器的 JavaScript 後再使用。</noscript>
+<script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/api.js"></script>
+<script src="assets/ui.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
